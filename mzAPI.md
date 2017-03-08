@@ -1,5 +1,3 @@
-# mzAPI
-
 mzAPI is a unified interface into a variety of machine-native data formats (as well as the general-purpose XML format mzML), allowing code to directly access unprocessed MS data while remaining cross-instrument compatible.  The principles and motivations behind mzAPI are detailed in [this publication](http://www.nature.com/nmeth/journal/v6/n4/full/nmeth0409-240.html), although some details of the interface have changed since then.
 
 Due to the limitations or particular capabilities of different instruments, additional functions are available with some formats; see the help page for each format for a description of format-specific methods.
