@@ -39,7 +39,7 @@ Methods/attributes:
 
     from multiplierz.mzReport import reader, writer
     
-    rdr = reader(r'C:\Users\Max\Desktop\Projects\pepsWithCDK14.xlsx')
+    rdr = reader(r'C:\Users\Max\Desktop\Projects\example_input.xlsx')
     wtr = writer(r'C:\Users\Max\Desktop\Projects\example_output.mzD',
                  columns = rdr.columns + ['Row Number'])
     
