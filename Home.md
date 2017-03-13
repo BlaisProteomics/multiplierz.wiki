@@ -6,7 +6,7 @@ Welcome to Multiplierz, the open-source MS proteomics analysis package!  This wi
 
 1. [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
 2. [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch)
-3. [mzReport](https://github.com/MaxAlex/multiplierz/wiki/mzResults)
+3. [mzReport](https://github.com/MaxAlex/multiplierz/wiki/mzReport)
 4. [mzTools](https://github.com/MaxAlex/multiplierz/wiki/mzTools)
 5. [Mass Biochemistry](https://github.com/MaxAlex/multiplierz/wiki/mass_biochem)
 6. [MGF Tools](https://github.com/MaxAlex/multiplierz/wiki/MGF)
