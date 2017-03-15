@@ -9,12 +9,24 @@ Returns the mass of a given peptide, with the specified chemical modifications. 
 * Floating-point mass in Daltons
 * Chemical formula (string or atom-to-dalton-mass dict)
 * Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.
+
 The return value is the mass of the modified peptide, in Daltons.
 
 ##### `mz(peptide, mods, charge)`
 Returns the mass-over-charge value of the given peptide and modifications, with the specified charge; charge should be an integer, peptide and mods should have the same format as for `peptide_mass()`.
 
+##### `fragment(peptide, mods = [], charges = [1], ions = ['b', 'y'])`
+Returns an _in silico_ fragmentation of the specified peptide, with the specified modifications and for the specified charge states and fragment ion types.
 
+Modifications should be given as '<site><amino acid>: <mod name or mass>' strings; e.g., 'M3: Oxidation' or 'C15: 567.8909'.
+
+Currently only b and y ion fragmentation types are supported.
+
+
+##### `digest(peptide, enzyme = "Trypsin", missed_cleavages = 0)`
+Returns an _in silico_ digest of the specified peptide with the given enzyme.  The enzyme can be any member of `multiplierz.EnzymeSpecification`.  A number of missed cleavages can be specified, to provide digest products where a number of restriction sites haven't been successfully cleaved.
+
+Returns a list of (subsequence, (start-site, end-site), missed_cleavages) tuples.
 
 
 
