@@ -4,7 +4,7 @@
 
 ## Functions
 
-##### `peptide_mass(peptide, mods _= None_)`
+##### `peptide_mass(peptide, mods = None)`
 Returns the mass of a given peptide, with the specified chemical modifications.  The peptide should be given as an upper-case string of amino acid letter abbreviations (e.g., 'PEPTIDE'); the modifications can be given in several ways:
 * Floating-point mass in Daltons
 * Chemical formula (string or atom-to-dalton-mass dict)
