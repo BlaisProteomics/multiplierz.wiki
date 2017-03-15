@@ -1,0 +1,46 @@
+`multiplierz.mass_biochem` collects a set of tools for calculating analyte mass, _in silico_ digestion and fragmentation, and also contains several bits of physical data that are useful to have on hand.
+
+***
+
+## Functions
+
+##### `peptide_mass(peptide, mods _= None_)`
+Returns the mass of a given peptide, with the specified chemical modifications.  The peptide should be given as an upper-case string of amino acid letter abbreviations (e.g., 'PEPTIDE'); the modifications can be given in several ways:
+* Floating-point mass in Daltons
+* Chemical formula (string or atom-to-dalton-mass dict)
+* Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.
+The return value is the mass of the modified peptide, in Daltons.
+
+##### `mz(peptide, mods, charge)`
+Returns the mass-over-charge value of the given peptide and modifications, with the specified charge; charge should be an integer, peptide and mods should have the same format as for `peptide_mass()`.
+
+
+
+
+
+## Data
+
+##### `AminoAcidMasses`
+A dict of amino acids (by letter abbreviation) to (monoisotopic mass, average mass) tuples.
+
+##### `AminoAcidFormulas`
+A dict of amino acids (by letter abbreviation)-to-molecular formulas, given in atom-to-molecular count dicts, e.g.:
+
+    >>> AminoAcidFormulas['C']
+    {'C': 3, 'H': 7, 'N': 1, 'O': 2, 'S': 1}
+    >>> AminoAcidFormulas['K']['H']
+    14
+
+##### `EnzymeSpecification`
+A dict of enzyme names to their enzymatic specificity in regular expression form.  This allows ready identification of restriction sites in amino acid sequences using Python's built-in regular expression module, e.g.:
+
+    >>> EnzymeSpecification['Trypsin']
+    '[KR][^P]'
+    >>> import re
+    >>> sites = re.finditer(EnzymeSpecification['Trypsin'], 'MRLEKDRFSVNLDVKHFSPEELKVKV')
+    >>> [s.start()+1 for s in sites] # Add 1 to recover 1-indexed site number!
+    [2, 5, 7, 15, 23, 25]
+
+##### `AtomicMass`
+A dict of monoisotopic element masses, by letter abbreviation.
+
