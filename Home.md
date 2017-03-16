@@ -4,12 +4,13 @@ Welcome to Multiplierz, the open-source MS proteomics analysis package!  This wi
 
 ## Table of Contents
 
-1. [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
-2. [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch)
-3. [mzReport](https://github.com/MaxAlex/multiplierz/wiki/mzReport)
-4. [mzTools](https://github.com/MaxAlex/multiplierz/wiki/mzTools)
-5. [Mass Biochemistry](https://github.com/MaxAlex/multiplierz/wiki/mass_biochem)
-6. [MGF Tools](https://github.com/MaxAlex/multiplierz/wiki/MGF)
-7. [FASTA Tools](https://github.com/MaxAlex/multiplierz/wiki/FASTA)
-8. [Post-Processing Tools](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
+1. [Installation](https://github.com/MaxAlex/multiplierz/wiki/Installation)
+2. [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
+3. [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch)
+4. [mzReport](https://github.com/MaxAlex/multiplierz/wiki/mzReport)
+5. [mzTools](https://github.com/MaxAlex/multiplierz/wiki/mzTools)
+6. [Mass Biochemistry](https://github.com/MaxAlex/multiplierz/wiki/mass_biochem)
+7. [MGF Tools](https://github.com/MaxAlex/multiplierz/wiki/MGF)
+8. [FASTA Tools](https://github.com/MaxAlex/multiplierz/wiki/FASTA)
+9. [Post-Processing Tools](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
 
