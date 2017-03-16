@@ -29,5 +29,16 @@ Search parameters are accessible and settable through lookup syntax, and changes
     searcher['minimum_peaks'] = 20
     searcher.write('C:\Path\To\Updated\Parameter\File.xml')
 
-Documentation on the [Comet](http://comet-ms.sourceforge.net/) and [X! Tandem](http://www.thegpm.org/tandem/) parameter file formats can be found on their respective websites. 
+Documentation on the [Comet](http://comet-ms.sourceforge.net/) and [X! Tandem](http://www.thegpm.org/tandem/) parameter file formats can be found on their respective websites.  For Mascot searches, a Multiplierz parameter file form is used.
+
+##### Mascot Parameter Files
+
+The Multiplierz Mascot parameter file format is a simple representation of the same data submitted by the Mascot web search submission form.  See `example_mascot_parameters.par` for an example.  Notes on some of the parameters:
+
+`mascot_server` : The remote Mascot server to send search requests to (or `localhost`, if submitting searches from the same computer on which Mascot is installed.)  This will be the same address as provides the Mascot server homepage via a webbrowser.
+`USEREMAIL` and `USERNAME` : Identifiers associated with the search (so that, e.g., your colleagues can track you down and complain that you're monopolizing server time...).  This is **not** the same as the username for Mascot security.
+`DB` : Database(s) to search.  Note that multiple-database search is only available on Mascot versions 2.3 and later.
+`CLE` : Cleavage enzyme, as written in the Mascot enzymes settings list.
+`TOL` and `TOLU` : Tolerance and tolerance units for precursor peak identification.
+`ITOL` and `ITOLU` : Tolerance and tolerance units for fragment peak identification.
 
