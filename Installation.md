@@ -14,3 +14,29 @@ Alternately, to install from source, [clone this repository to your computer](ht
 
     python setup.py install
 
+After installing via either method, check that multiplierz installed successfully by running Python in console mode and executing
+
+    import multiplierz
+
+This will also initialize the multiplierz data directory, used to store settings files and persistent data.
+
+### 2. Activating the MS Data Access Modules
+
+Instrument data file access through [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/mzAPI) relies on several pre-compiled link library modules kindly provided by the instrument manufacturers.  These modules need to be registered with the Windows OS in order to function.  For easy installation, the steps of this process have been encapsulated into a Python function included with Multiplierz.
+
+**Important Note:**  If you have already installed non-vendor software which uses the AB Sciex Clearcore library or the Agilent MassHunter library, consider uninstalling these modules through the provided uninstall utilities before proceeding.  Pre-existing installations may cause the modules required by Multiplierz to not install correctly.
+
+[Open an administrator command prompt](https://technet.microsoft.com/en-us/library/cc947813(v=ws.10).aspx) and run Python in console mode.  Execute the following commands:
+
+    from multiplierz.mzAPI.management import registerInterfaces
+    registerInterfaces()
+
+Multiplierz will display a chart showing the status of each data format interface, and/or prompt for what additional steps are required to activate interfaces that aren't working.
+
+### 3. Configure Multiplierz
+
+When you first run Multiplierz, it will initialize a settings file that saves default information for searches and other utilities.  This file is unique for each user profile on the computer, so that different users on, e.g., a central bioinformatics server can maintain their own settings.  The settings file is located at:
+
+    C:\Users\<Username>\.multiplierz\settings.txt
+
+Of particular interest are the 'comet directory', 'xtandem directory', and 'mascot server' parameters; these tell [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch) where to find the respective search engines.  
