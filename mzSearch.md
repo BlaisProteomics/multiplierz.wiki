@@ -1,5 +1,9 @@
 mzSearch allows programmatic access to three popular database search engines for peptide identification; [Mascot](http://www.matrixscience.com/), [Comet](http://comet-ms.sourceforge.net/), and [X! Tandem](http://www.thegpm.org/tandem/).  The search interface allows the use of saved parameter files for each search engine, as well as in-program modification of parameters.  All search results are converted to tabular data, able to be manipulated by mzReport or further annotated/processed by routines such as [Pep2Gene](https://github.com/MaxAlex/multiplierz/wiki/mzTools) or [FDR analysis](https://github.com/MaxAlex/multiplierz/wiki/post_process).
 
+### Configuration
+
+Before you can use mzSearch, you must edit the Multiplierz settings to indicate the location of the server (in the case of Mascot) or executable (in the case of Comet or Tandem) to use.  The settings file is located at `C:\Users\<Your Username>\.multiplirez\settings.txt`.
+
 ## Search Instances
 
 All three engines are accessed through search objects, which store parameter data and which can trigger search runs:
