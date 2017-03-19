@@ -7,7 +7,7 @@ Due to the limitations or particular capabilities of different instruments, addi
 
 ### Installation\Troubleshooting Note
 
-The mzAPI interface relies on several proprietary code modules kindly provided by the instrument manufacturers.  Installation of these modules requires special steps beyond the standard Python package installation procedure; to make setup as easy as possible, most of these steps have been encapsulated in a module included with mzAPI, which is run automatically upon installation.  If you find that mzAPI is failing to work with a supported format, the first troubleshooting step should be to run the registerInterfaces() function.
+The mzAPI interface relies on several proprietary code modules kindly provided by the instrument manufacturers.  Installation of these modules requires special steps beyond the standard Python package installation procedure; to make setup as easy as possible, most of these steps have been encapsulated in a module included with mzAPI, which is to be run as part of [installation](https://github.com/MaxAlex/multiplierz/wiki/Installation).  If you find that mzAPI is failing to work with a supported format, the first troubleshooting step should be to re-run the registerInterfaces() function.
 
 Open an elevated command prompt (in most versions of Windows, this can be done by right-clicking the Terminal icon and selecting "Run as Administrator") and execute the following two commands in a Python console:
 
