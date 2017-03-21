@@ -1,6 +1,6 @@
 Welcome to Multiplierz, the open-source MS proteomics analysis package!  This wiki contains an overview and general how-to to help you use the basic features of the Multiplierz codebase.
 
-This wiki is still under construction; if you have questions that aren't answered here, email <williamM_alexander@dfci.harvard.edu>.
+This documentation is still under construction; if you have questions that aren't answered here, email <williamM_alexander@dfci.harvard.edu>.
 
 ***
 
