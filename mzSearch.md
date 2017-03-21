@@ -2,7 +2,7 @@ mzSearch allows programmatic access to three popular database search engines for
 
 ### Configuration
 
-Before you can use mzSearch, you must edit the Multiplierz settings to indicate the location of the server (in the case of Mascot) or executable (in the case of Comet or Tandem) to use.  The settings file is located at `C:\Users\<Your Username>\.multiplirez\settings.txt`.
+Before you can use mzSearch, you must edit the Multiplierz settings to indicate the location of the server (in the case of Mascot) or executable (in the case of Comet or Tandem) to use.  The settings file is located at `C:\Users\<Your Username>\.multiplirez\settings.txt`.  If you have mzDesktop installed, the same settings can be changed in the Preferences menu.
 
 ## Search Instances
 
