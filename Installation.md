@@ -4,15 +4,15 @@ Multiplierz was developed for Python version 2.7, 64-bit.  Not all features will
 
 ### 1. Installing the Library
 
-The easiest way to install the Multiplierz library is through the Python package manager, Pip.  First, download the pre-packaged Multiplierz wheel file from our [Sourceforge page](https://sourceforge.net/projects/multiplierz/files/multiplierz/multiplierz/) and run the following command (modifying the file path as appropriate):
+To install from source, [clone this repository to your computer](https://help.github.com/articles/cloning-a-repository/).  Navigate to the downloaded Multiplierz directory (which will contain setup.py) and run the command
 
-    c:\Python27\scripts\pip install C:\path\to\downloads\directory\multiplierz-2.0-py2-none-any.whl
+    c:\Python27\scripts\pip install .
 
 This will automatically install multiplierz along with the other Python libraries it requires in order to run.
 
-Alternately, to install from source, [clone this repository to your computer](https://help.github.com/articles/cloning-a-repository/).  **Before installing the code**, install [matplotlib](http://matplotlib.org/) (if not previously installed) either via Pip or the [Python Windows extensions page](http://www.lfd.uci.edu/~gohlke/pythonlibs/); this library is required for Python to run, and presently due to limitations of the PyPi repository it will not install correctly through the automatic distutils request.  To install the code, navigate to your multiplierz repository and run the command:
+Alternately, a packaged wheel file can be downloaded from [Sourceforge page](https://sourceforge.net/projects/multiplierz/files/multiplierz/multiplierz/).  The wheel can be installed by the command
 
-    python setup.py install
+    c:\Python27\scripts\pip install multiplierz-2.0-py2-none-any.whl
 
 After installing via either method, check that multiplierz installed successfully by running Python in console mode and executing
 
