@@ -5,7 +5,7 @@ Due to the limitations or particular capabilities of different instruments, addi
 
 ***
 
-### Installation\Troubleshooting Note
+#### Installation\Troubleshooting Note
 
 The mzAPI interface relies on several proprietary code modules kindly provided by the instrument manufacturers.  Installation of these modules requires special steps beyond the standard Python package installation procedure; to make setup as easy as possible, most of these steps have been encapsulated in a module included with mzAPI, which is to be run as part of [installation](https://github.com/MaxAlex/multiplierz/wiki/Installation).  If you find that mzAPI is failing to work with a supported format, the first troubleshooting step should be to re-run the registerInterfaces() function.
 
@@ -54,3 +54,31 @@ Returns the scan numbers of the first and last scans in the file.
 * `mzFile.time_range()`:
 Returns the first and last time value stored in the file.
 
+
+### Additional notes for RAW files
+
+An mzFile object accessing a Thermo RAW data file provides several additional functions exposing additional capabilities of the RAW file format:
+
+* `mzFile.lscan(target_scan)` : 
+Like `mzFile.scan`, except that the tuples contain additional elements; (M/Z, intensity, noise intensity, charge).  'Noise intensity' refers to the ambient level of background signal at the point of the peak, which has generally been filtered out.  Charge is the instrument-predicted charge of the peak; when no charge can be determined, this is 0.
+
+* `mzFile.extra_info(target_scan)` : 
+Returns a dict containing additional data about the specified scan, notably including the precursor mass of an MS2 spectrum or the injection time of the scan.
+
+* `mzFile.filters()` : 
+This returns the full set of filter strings (instrument-provided strings describing a spectrum's scan mode, time, and other details) of all scans in the file, listed by retention time.
+
+
+### Additional notes for AB Sciex WIFF files
+
+Data in WIFF format typically comes in multiple files.  When opening a file `some_file.WIFF`, mzAPI will look for a file `some_file.SCAN` in the same directory; if this file is not found, opening the WIFF file will fail.  Data from some instruments additionally requires an `.MTD` file, which also must be in the same directory, in those cases.
+
+WIFF data is also organized differently from most other formats.  A given run is split into a set of 'experiments' over a sequence of 'cycles', where each cycle one or more of the experiments obtains a spectrum, according to the instrument method being used in the run.  Typically, one of these experiments captures MS1 spectra every cycle, while additional experiments capture data-dependent or -independent MS2+ spectra.  Also, a single WIFF file can contain data from multiple runs (multiple 'samples.')  Thus, the natively transparent method of specifying a spectrum in a WIFF file is as a set of numbers specifying the cycle, experiment, and sample of the scan.
+
+For ease of use, mzAPI provides two modes of accessing WIFF data; the 'explicit numbering' mode directly exposes the numbering system described above; while the 'implicit numbering' mode opens only one sample (at the point of mzFile object initialization) and maps all scans in that cycle to a sequence of scan numbers in order of retention time, identical to the format of a RAW file.  The latter mode is intended to provide a cleaner and more standard API to WIFF data.
+
+When opening a WIFF data file, implicit numbering mode is default.  To open an explicit numbering-mode mzFile, set the 'implicit_mode' argument to False:
+
+    data = mzFile(r'some_file.WIFF', implicit_mode = False)
+
+ 
