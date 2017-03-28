@@ -34,7 +34,7 @@ The following functions are available to all formats.
 * `mzFile.scan(target_scan)`
 	Returns an MS spectrum, according to the specified scan number.  Scan numbering differs depending on the file 	format and instrument methods used to collect the data; it is always in sequential order of scan time.  The 	spectrum is returned as a list of (mz, intensity) pairs.
 	
-	IMPORTANT NOTE: Usually, target_scan should be an integer.  When opening some formats (notably, Thermo RAW files), 		target_scan can *also* be a floating-point value, in which case it is interpreted as a retention time.  This has 	the unfortunate side-effect that `data.scan(50)` and `data.scan(50.0)` may refer to different scans.
+	IMPORTANT NOTE: Usually, target_scan should be an integer.  When opening some formats (notably, Thermo RAW files), 		target_scan can instead be a floating-point value, in which case it is interpreted as a retention time.  This has 	the side-effect that `data.scan(50)` and `data.scan(50.0)` may refer to different scans.
 
 * `mzFile.xic(start_time, stop_time, start_mz, stop_mz)`:
 	Returns an eXtracted Ion Chromatogram over the data.  Time and MZ limits may be specified for most formats 	(excepting mzML, at present) or omitted to generate the Total Ion Chromatogram over the entire data range.  The XIC 	is returned as a list of (time, intensity) pairs.
