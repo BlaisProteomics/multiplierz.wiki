@@ -14,5 +14,5 @@ This documentation is still under construction; if you have questions that aren'
 6. [Mass Biochemistry](https://github.com/MaxAlex/multiplierz/wiki/mass_biochem)
 7. [MGF Tools](https://github.com/MaxAlex/multiplierz/wiki/MGF)
 8. [FASTA Tools](https://github.com/MaxAlex/multiplierz/wiki/FASTA)
-9. [Post-Processing Tools](https://github.com/MaxAlex/multiplierz/wiki/mzAPI)
+9. [Post-Processing Tools](https://github.com/MaxAlex/multiplierz/wiki/post_process)
 
