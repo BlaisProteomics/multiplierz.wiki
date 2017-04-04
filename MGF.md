@@ -29,7 +29,7 @@ Writes an MGF file.  Each entry must be a dict with a 'spectrum' member and addi
 An unfortunate limitation of MGF-based workflows is that the MGF format discards many forms of information which are liable to be useful in downstream post-processing steps.  A common approach to retaining information relevant to individual scans is to encode this data in the scan title, as this is guaranteed in most cases to always correspond in the output of a processing step to an individual scan spectrum.  These two functions convert between dicts of spectrum data and a terse but human-readable format that can be used as a spectrum title.  Also note that MGF files created by the `extract()` function above use spectrum titles in this format, so `standard_title_parse()` can be used by custom post-processing scripts to readily access information from the header.   
 
 For example, a spectrum title can be created by  
-    `title = standard_title_write('spectrometer_experiment_A1.RAW', mz = 5555.5, scan = 1000, charge = 3`  
+    `title = standard_title_write('spectrometer_experiment_A1.RAW', mz = 5555.5, scan = 1000, charge = 3)`  
 Which produces the string  
     `spectrometer_experiment_A1.RAW|MultiplierzMGF|SCAN:1000|MZ:5555.5|RT:23.3|charge:3`  
 And this can be converted back into an easily-accessed dict object;  
