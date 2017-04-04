@@ -15,3 +15,7 @@ This takes a list of (title, sequence) pairs as `fasta` and writes a FASTA forma
 
 ##### `Writer(filename, line_length = 80)`  
 This class supports iteratively writing FASTA files; this is useful for writing files too large to accumulate into memory.  `Writer` objects have two methods; `write(header, sequence)` writes an entry to the FASTA file, and `close()` closes the file.
+***
+
+##### `reverse_database(fasta, outputFile = None, include_forward = False)`
+Builds a reverse-sequence database, used for false-discovery rate analysis methods.  Reverse sequences are annotated with 'rev_' in the beginning of the header line.  If `include_forward` is True, the forward sequences are also included in the output database.
