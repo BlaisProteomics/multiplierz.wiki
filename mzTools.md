@@ -3,5 +3,6 @@ The high-level post-processing tools provided by Multiplierz are collected here;
 * [chargeTransform](https://github.com/MaxAlex/multiplierz/wiki/chargeTransform) - Charge deconvolution for intact protein spectra.
 * [pep2gene](https://github.com/MaxAlex/multiplierz/wiki/pep2gene) - Rapid protein and gene assignment.
 * [featureDetection](https://github.com/MaxAlex/multiplierz/wiki/featureDetection) - MS feature detection algorithm.
+* [featureUtilities](https://github.com/MaxAlex/multiplierz/wiki/featureDetection) - Tools for using feature data.
 * [silacAnalysis](https://github.com/MaxAlex/multiplierz/wiki/silacDnalysis) - Automatic SILAC quantiation algorithm.
 * [isoDist](https://github.com/MaxAlex/multiplierz/wiki/isotopeDist) - Isotopic envelope distribution prediction.
