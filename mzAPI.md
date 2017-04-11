@@ -60,7 +60,7 @@ Returns the first and last time value stored in the file.
 An mzFile object accessing a Thermo RAW data file provides several additional functions exposing additional capabilities of the RAW file format:
 
 * `mzFile.lscan(target_scan)` : 
-Like `mzFile.scan`, except that the tuples contain additional elements; (M/Z, intensity, noise intensity, charge).  'Noise intensity' refers to the ambient level of background signal at the point of the peak, which has generally been filtered out.  Charge is the instrument-predicted charge of the peak; when no charge can be determined, this is 0.
+Like `mzFile.scan`, except that the tuples contain additional elements; (M/Z, intensity, noise intensity, charge).  'Noise intensity' refers to the ambient level of background signal at the point of the peak, which has generally been filtered out.  Charge is the instrument-predicted charge of the peak; when no charge can be determined, this is 0.  Note that lscan data is always centroided.
 
 * `mzFile.extra_info(target_scan)` : 
 Returns a dict containing additional data about the specified scan, notably including the precursor mass of an MS2 spectrum or the injection time of the scan.
