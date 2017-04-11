@@ -1,0 +1,4 @@
+Feature detection is the process of defining and finding the traces of individual analyte molecules in MS1 time-M/Z space; this is often useful for quantitation, or for determining the effectiveness of chromatographic separation.  Feature detection is performed automatically by the Multiplierz SILAC analysis algorithm, but it can also be performed separately.
+
+##### `detectFeatures(datafile, tolerance = 10, force = False)` 
+This generates a feature data file for the specified MS data; the output file will be name of the input file plus the extension '.features'.  By default, this function terminates if a pre-existing file is found with this name; the `force` argument, set to True, will cause it to instead overwrite the pre-existing file.  `tolerance` is the M/Z deviation from expected values that will be accepted as the algorithm groups individual peaks into features, in units of parts-per-million; set this according to the mass accuracy of your instrument.
