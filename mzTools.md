@@ -4,5 +4,5 @@ The high-level post-processing tools provided by Multiplierz are collected here;
 * [pep2gene](https://github.com/MaxAlex/multiplierz/wiki/pep2gene) - Rapid protein and gene assignment.
 * [featureDetection](https://github.com/MaxAlex/multiplierz/wiki/featureDetection) - MS feature detection algorithm.
 * [featureUtilities](https://github.com/MaxAlex/multiplierz/wiki/featureUtilities) - Tools for using feature data.
-* [silacAnalysis](https://github.com/MaxAlex/multiplierz/wiki/silacDnalysis) - Automatic SILAC quantiation algorithm.
+* [silacAnalysis](https://github.com/MaxAlex/multiplierz/wiki/silacAnalysis) - Automatic SILAC quantiation algorithm.
 * [isoDist](https://github.com/MaxAlex/multiplierz/wiki/isotopeDist) - Isotopic envelope distribution prediction.
