@@ -19,3 +19,6 @@ This class supports iteratively writing FASTA files; this is useful for writing 
 
 ##### `reverse_database(fasta, outputFile = None, include_forward = False)`
 Builds a reverse-sequence database, used for false-discovery rate analysis methods.  Reverse sequences are annotated with 'rev_' in the beginning of the header line.  If `include_forward` is True, the forward sequences are also included in the output database.
+
+##### `combine(fasta_files, output)`
+Given a list of FASTA file paths, outputs concatenation of all files.
