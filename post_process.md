@@ -10,6 +10,6 @@ This function searches through the PSM report for PSMs assigned to a reverse-dat
 
 ***
 
-##### fractionation_plot(fractions, outputfile = None, fig_size = None, **kwargs)
+##### `fractionation_plot(fractions, outputfile = None, fig_size = None, **kwargs)`
 Multi-fraction MS experiments produce large datasets by spreading out peptide detection over many individual instrument runs, but the effectiveness of this method depends on the highly variable elution profiles of the sample being studied.  It is useful therefore to have a concise visual indication of fractionation effectiveness as part of an analytical workflow, so that subsequent experiments can be adjusted to better utilize the available instrument time.  `fractionation_plot` produces a scatterplot over the fractionation space (the degrees of organic/salt substrates used over the course of fractionation) indicating how many peptide identifications were made under each condition tested.
 `fractions` must be a list of `(organic, salt, search_results)` tuples; here `organic` and `salt` can be arbitrary numbers quantifying the composition of the substrate (these will be used as the data dimensions of the plot), while `search_results` can either be the path to a PSM result file or a PSM count.  
