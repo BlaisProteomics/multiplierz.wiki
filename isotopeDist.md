@@ -3,5 +3,5 @@
 ##### `multiplierz.mzTools.isoDist.forPeptide`
 Given a peptide string, this returns the expected isotopic ratio pattern, as a list of percentages.  The `i`th entry in the list corresponds to the `i`th isotopic peak in the (theoretical) distribution; the highest peak will have a value of `100.0`, while other peaks are reported as percent fractions of the greatest peak.
 
-##### `multiplierz.mzTOols.isoDist.forFormula'
+##### `multiplierz.mzTOols.isoDist.forFormula`
 Given a chemical formula string (e.g., `C120H300O48`), returns the expected isotopic ratio pattern.  Output format is identical to that of `forPeptide`.
