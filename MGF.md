@@ -1,4 +1,4 @@
-Mascot Generic Format (MGF) files are used as input to several database search engines; these files contain MS2 data with the required metadata (the charge and M/Z value of the analyte) necessary to identify the peptide being examined.  MGF is also a conveniently parsable and human-readable format, which makes it ideal for data pre-processing scripts.  Multiplierz provides several utilities to produce and manipulate MGF files.
+Mascot Generic Format (MGF) files are used as input to several database search engines; these files contain MS2 data with the required metadata (the charge and M/Z value of the analyte) necessary to identify the peptide being examined.  MGF is also a conveniently parsable and human-readable format, which makes it ideal for data pre-processing scripts.  Multiplierz provides several utilities to produce and manipulate MGF files, in the `multiplierz.mgf` module.
 ***
 
 ##### `extract(datafile, outputfile = None, default_charge = 2, centroid = True, scan_type = None,    deisotope_and_reduce_charge = True, min_mz = 140, precursor_tolerance = 0.005, isobaric_labels = None, label_tolerance = 0.01)`  
