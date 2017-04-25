@@ -2,11 +2,15 @@ This contains an interface for reading feature data (obtained from the [feature 
 
 ##### `class FeatureInterface(filename)`
 Opens the .features file specified.  Indexing syntax can be used to retrieve features by number (as written in the PSM feature annotations), so for example
+
     feature_obj = FeatureInterface('feature_data.features')
     x = feature_obj[10]
+
 Assigns the 10th feature in the file (an instance of the Feature class, see below) to x.
 All features in a given MZ range can be accessed through the `.mz_range()` method.  Given `feature_obj` from the above, 
+
     y = feature_obj.mz_range(325, 330)
+
 Assigns to y a list of (number, feature object) tuples.
 
 In order to handle open files correctly, it is a good idea to call the `.close()` method (which takes no arguments) when you are done with the interface object.
