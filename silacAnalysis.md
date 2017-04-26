@@ -13,3 +13,8 @@ There are several optional arguments:
 * `mzRegex` can be a regular expression (in [Python regular expression format](https://docs.python.org/2/library/re.html)) that converts the spectrum description format in the target PSM files to a string indicating the precursor M/Z.  For results that used the Multiplierz MGF extraction algorithm, and which therefore have description strings in the standard Multiplierz format, this is unnecessary.
 * `scanRegex`, likewise, can be a regular expression indicating the scan number of the target PSM.  Also unnecessary if the Multiplierz MGF extraction algorithm was used.
 * `tolerance` sets the mass accuracy tolerance used in the feature detection and other steps of the process; this should be set according to the mass accuracy of your instrument.  This is given in units of parts-per-million.
+
+
+#### Additional notes
+* Currently, only K and R tagging is supported.  Attempting to use the SILAC analysis function for other label types may not give expected results.
+* The output from a SILAC quantitation analysis is not a full representation of the peptide identification set given in the input file; peptides for which no quantitation is theoretically possible will be omitted.  In particular, peptides that do not have labellable residues (K and R), or which are incompletely labelled (have some labelled K/R residues alongside unlabelled K/R residues) will be omitted.
