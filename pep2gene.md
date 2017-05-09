@@ -11,7 +11,7 @@ This uses a Pep2Gene database to annotate a provided PSM report with gene and pr
 
 ***
 
-#### The Algorithm
+#### The Pep2Gene Algorithm
 
 Pep2Gene works by compiling a set of lookup tables ahead of time, which (thanks to the highly efficient Python hashtable implementation) allow O(1) indexing into large sets of protein names, gene names, and peptide fragments.  The database compilation step in `create_fasta_index()` has two primary components:
 * The set of protein accessions present in the target FASTA file are extracted, and a set of queries are made to the [Uniprot database](http://www.uniprot.org/help/programmatic_access) to obtain a protein-to-gene lookup table for the protein set.
