@@ -12,6 +12,7 @@ This documentation is still under construction; if you have questions that aren'
 4. [mzReport](https://github.com/MaxAlex/multiplierz/wiki/mzReport)
 5. [mzTools](https://github.com/MaxAlex/multiplierz/wiki/mzTools)
 6. [Mass Biochemistry](https://github.com/MaxAlex/multiplierz/wiki/mass_biochem)
+7. [Spectral Processing](https://github.com/MaxAlex/multiplierz/wiki/spectral_process)
 7. [MGF Tools](https://github.com/MaxAlex/multiplierz/wiki/MGF)
 8. [FASTA Tools](https://github.com/MaxAlex/multiplierz/wiki/FASTA)
 9. [Post-Processing Tools](https://github.com/MaxAlex/multiplierz/wiki/post_process)
