@@ -8,3 +8,18 @@ This generates a Pep2Gene database for the protein sequences in the provided FAS
 
 ##### `add_gene_ids(target_file, p2g_database, target_sheet = None, outputfile = None, inPlace = False, distinguish_leucine = True)`  
 This uses a Pep2Gene database to annotate a provided PSM report with gene and protein assignments.  The `target_file` can be a Multiplierz PSM report in any file format; `p2g_database` must be a file produced by `create_fasta_index`.  For Excel files `target_sheet` can be used to specify which of a multi-sheet file should be annotated.  `distinguish_leucine` must be False if the same parameter was False when generating the database file.
+
+***
+
+#### The Algorithm
+
+Pep2Gene works by compiling a set of lookup tables ahead of time, which (thanks to the highly efficient Python hashtable implementation) allow O(1) indexing into large sets of protein names, gene names, and peptide fragments.  The database compilation step in `create_fasta_index()` has two primary components:
+* The set of protein accessions present in the target FASTA file are extracted, and a set of queries are made to the [Uniprot database](http://www.uniprot.org/help/programmatic_access) to obtain a protein-to-gene lookup table for the protein set.
+* Every protein sequence in the FASTA file is decomposed into a set of successive 4-mers; e.g., the peptide sequence 'PEPTIDE' would become the set ('PEPT', 'EPTI', 'PTID', 'TIDE').  A 4-mer-to-protein lookup table is created whose keys are individual 4-mers found in the FASTA file sequences, and the values of which are exhaustive lists of every protein in the file that contained the given 4-mer.
+
+These tables, along with the original FASTA data, are written into the `.pep2gene` file as a compressed [Pickle archive](https://docs.python.org/2/library/pickle.html).
+
+With these tables, `add_gene_ids()` can efficiently lookup the protein and genes corresponding to a specified peptide.
+* Each peptide is decomposed into a set of 4-mers, identically to the process performed on whole protein sequences above.
+* Using the 4-mer-to-protein lookup table, a set of proteins is obtained for every 4-mer in the decomposition.  Since the peptide, necessarily, contains every 4-mer in the decomposition, a protein it is derived from **must** also contain every 4-mer, and must therefore be in every one of these sets.  The set intersection of these sets is taken, which usually results in a small number (< 10) of candidate proteins.  From these, true matches are determined by ensuring that the peptide appears in the protein sequence.
+* With the set of progenitor proteins known, the protein-to-gene lookup table is used to get the matching set of genes.
