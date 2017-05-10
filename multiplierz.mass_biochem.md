@@ -13,7 +13,7 @@ Returns the mass of a given peptide, with the specified chemical modifications. 
 The return value is the mass of the modified peptide, in Daltons.
 
 ##### `mz(peptide, mods, charge)`
-Returns the mass-over-charge value of the given peptide and modifications, with the specified charge; charge should be an integer, peptide and mods should have the same format as for `peptide_mass()`.
+Returns the M/Z value of the given peptide and modifications, with the specified charge; charge should be an integer, peptide and mods should have the same format as for `peptide_mass()`.
 
 ##### `fragment(peptide, mods = [], charges = [1], ions = ['b', 'y'])`
 Returns an _in silico_ fragmentation of the specified peptide, with the specified modifications and for the specified charge states and fragment ion types.
