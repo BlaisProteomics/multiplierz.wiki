@@ -1,4 +1,6 @@
-The FASTA file format is the canonical format for storing sequence data, including the amino acid sequences used in proteomics applications.  Multiplierz provides several functions for creating and manipulating FASTA files, including the decoy sequence databases used for statistical analysis of database search result reliability, in the `multiplierz.fasta` module.
+### multiplierz.fasta
+
+The FASTA file format is the canonical format for storing sequence data, including the amino acid sequences used in proteomics applications.  Multiplierz provides several functions for creating and manipulating FASTA files, including the decoy sequence databases used for statistical analysis of database search result reliability.
 
 Multiplierz features transparent support for zipped FASTA files; files ending with '.gz' will be opened using Python's built-in gzip support, and providing a filename ending with '.gz' to a writer function will produce a zipped output file.  Note that zipped files may not be compatible with database search engines.
 ***
