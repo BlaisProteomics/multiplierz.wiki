@@ -8,7 +8,7 @@
 Returns the mass of a given peptide, with the specified chemical modifications.  The peptide should be given as an upper-case string of amino acid letter abbreviations (e.g., 'PEPTIDE'); the modifications can be given in several ways:
 * Floating-point mass in Daltons
 * Chemical formula (string or atom-to-dalton-mass dict)
-* Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.
+* Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.)
 
 The return value is the mass of the modified peptide, in Daltons.
 
