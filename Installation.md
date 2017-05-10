@@ -39,4 +39,4 @@ When you first run Multiplierz, it will initialize a settings file that saves de
 
     C:\Users\<Username>\.multiplierz\settings.txt
 
-Of particular interest are the 'comet directory', 'xtandem directory', and 'mascot server' parameters; these tell [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch) where to find the respective search engines.  
+Of particular interest are the 'comet directory', 'xtandem directory', and 'mascot server' parameters; these tell [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzSearch) where to find the respective search engines.  
