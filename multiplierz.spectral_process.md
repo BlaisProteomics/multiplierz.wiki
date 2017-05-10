@@ -1,5 +1,3 @@
-### multiplierz.spectral_process
-
 The first substantiative step of most MS analysis workflows is pre-processing the raw spectral data, for example to optimize results from later peptide identification steps.  Noise peaks can substantially decrease the usefulness of spectra; while noise cannot be completely eliminated without actually possessing the corresponding analyte identification(s), heuristic filters can be applied which tend to reduce noise.
 
 Of particular note in this module is the **peak picking** algorithm, which detects isotopic envelopes produced by peptide precursor peaks.  On sufficiently high-mass-accuracy spectrometers, these are a highly reliable determinant between valid MS1 precursor peaks and noise, and also can accompany MS2 fragment peaks in spectra derived from some highly-charged precursors.  Peak picking is therefore useful both for MS1 precursor identification as well as MS2 spectral cleaning, and serves as a basis for other functions such as `deisotope_reduce_scan()` in this module, or the [Multiplierz feature detection algorithm](https://github.com/MaxAlex/multiplierz/wiki/featureDetection).
