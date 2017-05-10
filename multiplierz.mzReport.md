@@ -1,4 +1,4 @@
-mzReport is an interface to multiple formats of tabular data, including the multiplierz-native mzResults database (.mzD) format.  It is geared towards interpreting the results of database searches performed through [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/mzSearch), but it is a general-purpose tool that can open any supported file type.
+mzReport is an interface to multiple formats of tabular data, including the multiplierz-native mzResults database (.mzD) format.  It is geared towards interpreting the results of database searches performed through [mzSearch](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzSearch), but it is a general-purpose tool that can open any supported file type.
 
 ## Supported Formats
 
