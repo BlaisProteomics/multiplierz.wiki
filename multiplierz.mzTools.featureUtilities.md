@@ -1,4 +1,4 @@
-This contains an interface for reading feature data (obtained from the [feature detection module](https://github.com/MaxAlex/multiplierz/wiki/featureDetection)) for use in scripts.
+This contains an interface for reading feature data (obtained from the [feature detection module](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzTools.featureDetection)) for use in scripts.
 
 ##### `class FeatureInterface(filename)`
 Opens the .features file specified.  Indexing syntax can be used to retrieve features by number (as written in the PSM feature annotations), so for example
