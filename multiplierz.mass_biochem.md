@@ -9,10 +9,11 @@ Returns the mass of a given peptide, with the specified chemical modifications. 
 * Floating-point mass in Daltons
 * Chemical formula (string or atom-to-dalton-mass dict)
 * Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.)
+* Floating-point mass or modification mass with a specified amino acid site in Mascot format, e.g.: 'M6: Oxidation' or 'M6: 16.000'.
 
 The return value is the mass of the modified peptide, in Daltons.
 
-##### `mz(peptide, mods, charge)`
+##### `peptide_mz(peptide, mods, charge)`
 Returns the M/Z value of the given peptide and modifications, with the specified charge; charge should be an integer, peptide and mods should have the same format as for `peptide_mass()`.
 
 ##### `fragment(peptide, mods = [], charges = [1], ions = ['b', 'y'])`
