@@ -15,6 +15,7 @@ Assigns to y a list of (number, feature object) tuples.
 
 In order to handle open files correctly, it is a good idea to call the `.close()` method (which takes no arguments) when you are done with the interface object.
 
+***
 
 ##### `class Feature()`
 The Feature class represents the data about a single MS feature.  Concretely, this comprises a set of (centroided) MS peaks across a number of (not necessarily successive) MS1 spectra.  From this are derived the charge state of the analyte (by comparing the M/Z of differing isotopic peaks) and the mass value (by taking the M/Z of the apparent monoisotopic peak.)
