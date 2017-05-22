@@ -1,4 +1,4 @@
-There are various post-database search result processing procedures that are useful in typical proteomic workflows.  Several useful algorithms for evaluating and categorizing PSM (Peptide Spectral Match) result files are collected in this module.  These are all designed to operate on result files of the types returned from mzSearch sessions.
+There are various post-database search result processing procedures that are useful in typical proteomic workflows.  Several useful algorithms for evaluating and categorizing Peptide Spectrum Match (PSM) result files are collected in this module.  These are all designed to operate on result files of the types returned from mzSearch sessions.
 ***
 
 ##### `combine_accessions(reportfile, outputfile = None)`  
