@@ -10,6 +10,7 @@ Returns the mass of a given peptide, with the specified chemical modifications. 
 * Chemical formula (string or atom-to-dalton-mass dict)
 * Modification name (looked up in the dict `multiplierz.ModificationFormulae`, which may be safely customized with new modifications.)
 * Floating-point mass or modification name with a specified amino acid site in Mascot format, e.g.: 'M6: Oxidation' or 'M6: 16.000'.
+* A list or semicolon-separated list in string format of any of the above.
 
 The return value is the mass of the modified peptide, in Daltons.
 
