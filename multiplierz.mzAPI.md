@@ -2,7 +2,7 @@ mzAPI is a unified interface into a variety of machine-native data formats (as w
 
 Due to the limitations and strengths of different instruments, additional functions are available with some formats; see the help page for each format for a description of format-specific methods.
 
-To the best of our knowledge, mzAPI compatible with all instances of a given file format, but in specialized cases there may be exceptions.  For instance, data from DIA/SWATH experiments, GC-MS instruments, very large data files (>10 GB), and so on may not yet be fully supported.  If you encounter errors or unexpected behavior while using mzAPI on these kinds of data please [let us know](https://github.com/BlaisProteomics/multiplierz/issues).
+Note regarding DIA/SWATH data files:  We confirmed mzAPI can open and access scan data from DIA/SWATH experiments.  We encourage anyone interested in developing tools to process this type of data to contact us directly.  
 
 ***
 
