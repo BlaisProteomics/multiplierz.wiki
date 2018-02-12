@@ -11,6 +11,8 @@ Generates a feature data file, or uses an existing file if one is found, and use
 * `feature end scan` : The last MS1 scan in which the feature is evident.
 * `feature start time` : Retention time index of the first MS1 scan.
 * `feature end time`: Retention time index of the last MS1 scan.
+* `feature skewness`: The [skew](https://en.wikipedia.org/wiki/Skewness) of the feature XIC; potentially useful for detecting invalid or unusual elution profiles.
+* `feature kurtosis`: the [kurtosis](https://en.wikipedia.org/wiki/kurtosis) for the XIC; potentially useful for detecting invalid or unusual elution profiles.
 
 ***
 
