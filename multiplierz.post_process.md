@@ -8,6 +8,9 @@ Many database search algorithms return a set of results for each spectrum, where
 An important step in the statistical validation of an MS experiment is to determine the False Discovery Rate of PSMs in the final report, and to remove PSMs whose estimated FDR is above a given threshold (popularly, 1%.)  This is usually performed by searching the spectra data against both a true sequence database for the target organism(s) and a decoy database generated from the same sequences (e.g., by taking the organism sequences and reversing them.)  Since sequences in the decoy databases are assumed to be not present in the sample, the rate of matches to these sequences is considered to indicate the rate of false matches in the data as a whole.  
 This function searches through the PSM report for PSMs assigned to a reverse-database 'protein', indicated by the presence of an indicator substring given in `decoyString`; for reverse databases created by `multiplierz.fasta.reverse_database()`, this is 'rev_' (which is the default value in this function.)  FDR calculation is performed and a peptide score corresponding to the FDR threshold is determined; PSMs scoring below this determined score are removed from the main data.  Additional arguments specify whether additional statistics and data are retained in additional sheets. 
 
+##### `concatenate_reports(reportfile, outputfile)`
+Given a set of report files, writes a single file that contains all rows from each in a single table.  Note that if files have differing columns, the output file columns will be the intersection of all the input files' columns.
+
 ***
 
 ##### `fractionation_plot(fractions, outputfile = None, fig_size = None, **kwargs)`
