@@ -30,7 +30,11 @@ Returns an _in silico_ digest of the specified peptide with the given enzyme.  T
 
 Returns a list of (subsequence, (start-site, end-site), missed_cleavages) tuples.
 
+##### `add_protons(mass, charge)` 
+Given an unprotonated analyte mass, returns the M/Z of the same molecule with the specified positive charge.
 
+##### `remove_protons(mass, charge)`
+The reverse of `add_protons`; given the M/Z of a charged analyte with the specified charge, returns the unprotonated mass.
 
 ## Data
 
