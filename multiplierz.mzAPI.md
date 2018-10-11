@@ -44,10 +44,10 @@ The following functions are available to all formats.
 * `mzFile.scan_info(start_time, stop_time, start_mz, stop_mz)`:
 Generates a list of available scans in the file.  Time and MZ limits may be omitted to return info on all scans.  The return value is a list of (time, mz, scan number, scan level, scan mode) tuples.
 
-* `mzFile.scan_time_from_scan_name(scan)` and `mzFile.scan_from_time(scan)`:
+* `mzFile.scan_time_from_scan_name(scan)` and `mzFile.scan_for_time(scan)`:
 Synonymous functions, which return the time of a scan specified by its scan number.
 
-* `mzFile.scan_name_from_scan_time(time)` and `mzFile.time_from_scan(scan)`:
+* `mzFile.scan_name_from_scan_time(time)` and `mzFile.time_for_scan(scan)`:
 Synonymous functions, which return the scan number corresponding to the specified time.  When there is no exact match, the closest scan is selected, if applicable.
 
 * `mzFile.scan_range()`:
