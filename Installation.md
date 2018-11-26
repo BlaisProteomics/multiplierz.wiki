@@ -22,13 +22,13 @@ This will also initialize the multiplierz data directory, used to store settings
 
 ### 2. Activating the MS Data Access Modules
 
+**Important Note:**  If you have already installed non-vendor software which uses the AB Sciex Clearcore library or the Agilent MassHunter library, consider uninstalling these modules through the provided uninstall utilities before proceeding.  Pre-existing installations may cause the modules required by Multiplierz to not install correctly.
+
 Instrument data file access through [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzAPI) relies on several pre-compiled link library modules kindly provided by the instrument manufacturers.  These modules need to be registered with the Windows OS in order to function.  For easy installation, the steps of this process have been encapsulated into a Python function included with Multiplierz.  Open a command line window and run the command:
 
      python -m multiplierz.mzAPI.management
 
 (Substituting in the path to your Python executable in place of "python" if necessary.)  Multiplierz will display a chart showing the status of each data format interface, and/or prompt for what additional steps are required to activate interfaces that aren't working.
-
-**Important Note:**  If you have already installed non-vendor software which uses the AB Sciex Clearcore library or the Agilent MassHunter library, consider uninstalling these modules through the provided uninstall utilities before proceeding.  Pre-existing installations may cause the modules required by Multiplierz to not install correctly.
 
 ### 3. Configure Multiplierz
 
