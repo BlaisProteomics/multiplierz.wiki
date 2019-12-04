@@ -1,8 +1,8 @@
 Multiplierz has been packaged to be as easy to install as possible.  To ensure that the MS file interface modules work correctly, however, please follow the directions below.
 
-Multiplierz requires Python version >= 2.7, 64-bit.  You must have [installed Python](https://www.python.org/) before installing the Multiplierz library.  (The [mzDesktop standalone environment](https://sourceforge.net/projects/multiplierz/), however, does not require a Python installation.)
+Multiplierz requires 64-bit Python, version 2.7 or later.  You must have [installed Python](https://www.python.org/) before installing the Multiplierz library.  (The [mzDesktop standalone environment](https://sourceforge.net/projects/multiplierz/), however, does not require a Python installation.)
 
-As an alternative to the below, multiplierz [can be installed in a Docker image](https://gist.github.com/MaxAlex/d976babed8e2e92db962e5319791d2a4).  (Note, as of 12/19, AB SCIEX data format access is not available under Linux.)
+As an alternative to the below, multiplierz [can be installed in a Docker image](https://gist.github.com/MaxAlex/d976babed8e2e92db962e5319791d2a4).  (**Note**; as of 12/19, AB SCIEX data format access is not available under Linux.)
 
 ### 1. Installing the Library
 
