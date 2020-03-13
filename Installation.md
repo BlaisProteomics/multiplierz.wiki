@@ -1,6 +1,6 @@
 Multiplierz has been packaged to be as easy to install as possible.  To ensure that the MS file interface modules work correctly, however, please follow the directions below.
 
-Multiplierz requires 64-bit Python, version 2.7 or later.  You must have [installed Python](https://www.python.org/) before installing the Multiplierz library.  (The [mzDesktop standalone environment](https://sourceforge.net/projects/multiplierz/), however, does not require a Python installation.)
+Multiplierz requires 64-bit Python, version 2.7 or later (tested up to 3.7.)  You must have [installed Python](https://www.python.org/) before installing the Multiplierz library.  (The [mzDesktop standalone environment](https://sourceforge.net/projects/multiplierz/), however, does not require a Python installation.)
 
 As an alternative to the below, multiplierz [can be installed in a Docker image](https://gist.github.com/MaxAlex/d976babed8e2e92db962e5319791d2a4).  (**Note**; as of 12/19, AB SCIEX data format access is not available under Linux.)
 
@@ -26,7 +26,9 @@ This will also initialize the multiplierz data directory, used to store settings
 
 **Important Note:**  If you have already installed non-vendor software which uses the AB Sciex Clearcore library or the Agilent MassHunter library, consider uninstalling these modules through the provided uninstall utilities before proceeding.  Pre-existing installations may cause the modules required by Multiplierz to not install correctly.
 
-Instrument data file access through [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzAPI) relies on several pre-compiled link library modules kindly provided by the instrument manufacturers.  These modules need to be registered with the Windows OS in order to function.  For easy installation, the steps of this process have been encapsulated into a Python function included with Multiplierz.  Open a command line window and run the command:
+For Thermo .RAW file access, the Microsoft Visual C++ Redistributable package must be installed, which can be [obtained free from Microsoft here.](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
+
+Instrument data file access through [mzAPI](https://github.com/MaxAlex/multiplierz/wiki/multiplierz.mzAPI) relies on several pre-compiled link library modules kindly provided by the instrument manufacturers.  The modules enabling access to AB Sciex and Agilent data need to be registered with the Windows OS in order to function.  For easy installation, the steps of this process have been encapsulated into a Python function included with Multiplierz.  Open a command line window and run the command:
 
      python -m multiplierz.mzAPI.management
 
